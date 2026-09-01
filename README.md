@@ -90,14 +90,14 @@ The portfolio will be available on the localhost URL provided by the development
 
 The portfolio is deployed using Vercel.
 
-🌐 Live Portfolio:
-https://dinesh-portfolio.vercel.app/
+🌐 Live Portfoli/o:
+https://dinesh-portfolio-rust.vercel.app/
 
 ---
 
 📬 Connect With Me
 
-- 🌐 Portfolio: https://dinesh-portfolio.vercel.app/
+- 🌐 Portfolio: https://dinesh-portfolio-rust.vercel.app/
 - 💻 GitHub: https://github.com/DineshS514
 - 🔗 LinkedIn: https://www.linkedin.com/in/dinesh-s-6a62072b0
 - 🧑‍💻 LeetCode: https://leetcode.com/u/Dinesh9514/
