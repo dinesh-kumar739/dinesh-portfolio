@@ -100,7 +100,7 @@ https://dinesh-portfolio.vercel.app/
 - 🌐 Portfolio: https://dinesh-portfolio.vercel.app/
 - 💻 GitHub: https://github.com/DineshS514
 - 🔗 LinkedIn: https://www.linkedin.com/in/dinesh-s-6a62072b0
-- 🧑‍💻 LeetCode: Add Dinesh's correct LeetCode profile URL
+- 🧑‍💻 LeetCode: https://leetcode.com/u/Dinesh9514/
 
 ---
 
