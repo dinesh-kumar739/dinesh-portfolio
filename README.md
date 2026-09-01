@@ -1,16 +1,58 @@
-# React + Vite
+👋 Dinesh S — Developer Portfolio
+�
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Computer Science Undergraduate | Full Stack Developer
+A modern personal portfolio website showcasing my skills, projects, and development journey.
+🌐 Live Portfolio⁠�
+�
 
-Currently, two official plugins are available:
+📌 About
+I am a Computer Science undergraduate and an aspiring Full Stack Developer interested in creating modern, responsive, and user-friendly web applications.
+This portfolio showcases my technical skills, projects, resume, and professional profile.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🛠️ Tech Stack
+Languages: Java, JavaScript
+Frontend: HTML, CSS, React.js
+Backend: Node.js, Express.js
+APIs: REST API
+Version Control: Git, GitHub
 
-## React Compiler
+🚀 Projects
+🔹 Log File Anomaly Detector
+A web-based application that analyzes log files, identifies abnormal activities, classifies them based on severity, and provides explanations to help users understand potential issues quickly.
+Technologies: Python, Flask, HTML, CSS
+🔹 Personal Developer Portfolio
+A responsive portfolio website created to showcase my technical skills, projects, resume, and professional profile.
+Technologies: React.js, JavaScript, HTML, CSS
+🌐 Live Portfolio⁠�
+✨ Features
+📱 Responsive design
+🎨 Modern and clean user interface
+👨‍💻 About Me section
+🛠️ Technical skills showcase
+🚀 Projects showcase
+📄 Resume download
+🔗 Project demo links
+📬 Contact section
+📱 Mobile-friendly navigation
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+⚙️ Run Locally
+git clone https://github.com/DineshS514/dinesh-portfolio.git
+cd dinesh-portfolio
+npm install
+npm run dev
 
-## Expanding the Oxlint configuration
+🌐 Deployment
+The portfolio is deployed using Vercel.
+🔗 Visit Live Portfolio⁠�
+📬 Connect With Me
+🌐 Portfolio⁠�
+💻 GitHub⁠�
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+⭐ Thank You
+Thank you for visiting my repository and exploring my work!
+�
+
+🚀 Learn • Build • Improve
+Dinesh S
+�
