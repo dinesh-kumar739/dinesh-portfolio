@@ -4,7 +4,7 @@ Computer Science Undergraduate | Full Stack Developer
 
 A modern, responsive personal portfolio website showcasing Dinesh S's skills, projects, professional profile, and development journey.
 
-🌐 Live Portfolio: "Visit Portfolio" (https://dinesh-portfolio.vercel.app/)
+🌐 Live Portfolio: https://dinesh-portfolio-rust.vercel.app/
 
 ---
 
