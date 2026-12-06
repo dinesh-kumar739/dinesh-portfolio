@@ -1,115 +1,80 @@
-👋 Dinesh S — Developer Portfolio
+﻿# Dinesh Kushwaha — Portfolio
 
-Computer Science Undergraduate | Full Stack Developer
+Personal portfolio website showcasing software development skills, projects, education, competitive programming and professional links.
 
-A modern, responsive personal portfolio website showcasing Dinesh S's skills, projects, professional profile, and development journey.
+## Tech Stack
 
-🌐 Live Portfolio: https://dinesh-portfolio-rust.vercel.app/
+- React
+- Vite
+- JavaScript
+- CSS
+- Lucide React
 
----
+## Features
 
-📌 About
+- Responsive portfolio layout
+- Luxury editorial visual theme
+- Smooth section navigation
+- Project showcase with preview artwork
+- Competitive programming highlights
+- Education and achievements
+- Resume section
+- Professional social links
+- Contact information
+- Scroll animations
 
-Hi, I'm Dinesh S, a Computer Science undergraduate and aspiring Full Stack Developer passionate about building modern, responsive, and user-friendly web applications.
+## Run Locally
 
-This portfolio highlights my technical skills, projects, resume, and professional profiles in a clean and professional interface.
+Install dependencies:
 
----
-
-🛠️ Tech Stack
-
-- Languages: Java, JavaScript
-- Frontend: HTML5, CSS3, React.js
-- Backend: Node.js, Express.js
-- APIs: REST APIs
-- Tools: Git, GitHub, VS Code
-- Deployment: Vercel
-
----
-
-🚀 Featured Project
-
-🤖 AI Course-to-Career Navigator
-
-AI Course-to-Career Navigator is an AI-powered application designed to help users navigate their learning and career journey by connecting courses, skills, and career opportunities.
-
-The project focuses on providing a practical way to explore learning paths and make informed career decisions.
-
-Technologies:
-Python • AI/ML • Web Technologies • REST APIs
-
-🔗 Project Links
-
-🌐 Live Demo:
-https://ai-course-to-career-navigation.onrender.com/
-
-💻 Source Code:
-https://github.com/Dinesh9514/AI-Course-to-career-navigation
-
----
-
-✨ Portfolio Features
-
-- 🎨 Clean and modern user interface
-- 📱 Fully responsive design
-- 👨‍💻 About Me section
-- 🛠️ Technical Skills section
-- 🚀 Project showcase
-- 📄 Resume access
-- 🌐 Live project demonstrations
-- 💻 GitHub source-code links
-- 🔗 Professional social links
-- 📬 Contact section
-- 📱 Mobile-friendly navigation
-
----
-
-⚙️ Run Locally
-
-1. Clone the repository
-
-git clone https://github.com/DineshS514/dinesh-portfolio.git
-
-2. Navigate to the project
-
-cd dinesh-portfolio
-
-3. Install dependencies
-
+```bash
 npm install
+```
 
-4. Start the development server
+Start development server:
 
+```bash
 npm run dev
+```
 
-The portfolio will be available on the localhost URL provided by the development server.
+Create production build:
 
----
+```bash
+npm run build
+```
 
-🌐 Deployment
+Preview production build:
 
-The portfolio is deployed using Vercel.
+```bash
+npm run preview
+```
 
-🌐 Live Portfoli/o:
-https://dinesh-portfolio-rust.vercel.app/
+## Resume PDF
 
----
+Place the resume file at:
 
-📬 Connect With Me
+`public/resume/Dinesh_Kushwaha_Resume.pdf`
 
-- 🌐 Portfolio: https://dinesh-portfolio-rust.vercel.app/
-- 💻 GitHub: https://github.com/DineshS514
-- 🔗 LinkedIn: https://www.linkedin.com/in/dinesh-s-6a62072b0
-- 🧑‍💻 LeetCode: https://leetcode.com/u/Dinesh9514/
+## Project Structure
 
----
+```text
+src/
+  assets/
+  components/
+    animations/
+    common/
+    navigation/
+    ui/
+  data/
+  hooks/
+  sections/
+public/
+```
 
-⭐ Thank You
+## Deployment
 
-Thank you for visiting my repository and exploring my portfolio.
+The project is configured for Vercel. Import the repository, use `npm run build` as the build command and `dist` as the output directory.
 
-I'm continuously learning, building projects, and improving my development skills.
+## Author
 
-🚀 Learn • Build • Improve
-
-Dinesh S
+Dinesh Kushwaha

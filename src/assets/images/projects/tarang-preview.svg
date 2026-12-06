@@ -1,0 +1,24 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#e6e9df"/><stop offset="1" stop-color="#cbd5c8"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="520" fill="url(#bg)"/>
+  <circle cx="760" cy="90" r="190" fill="#fff" opacity=".18"/>
+  <rect x="190" y="95" width="520" height="330" rx="18" fill="#faf9f5" stroke="#b4bdae" stroke-width="2"/>
+  <rect x="190" y="95" width="520" height="55" rx="18" fill="#35473e"/>
+  <circle cx="225" cy="122" r="7" fill="#d8c8a9"/>
+  <text x="250" y="128" fill="#f7f4ed" font-family="Arial,sans-serif" font-size="17">tarang</text>
+  <circle cx="670" cy="122" r="6" fill="#a9c4a9"/>
+  <rect x="225" y="180" width="235" height="62" rx="15" fill="#e9e5da"/>
+  <rect x="440" y="270" width="230" height="65" rx="15" fill="#52695a"/>
+  <rect x="245" y="198" width="150" height="7" rx="4" fill="#aaa395"/>
+  <rect x="245" y="215" width="105" height="6" rx="3" fill="#c2b9a9"/>
+  <rect x="465" y="290" width="145" height="7" rx="4" fill="#e9eee6"/>
+  <rect x="465" y="307" width="110" height="6" rx="3" fill="#c8d4c8"/>
+  <path d="M280 365 Q300 345 320 365 T360 365 T400 365 T440 365" fill="none" stroke="#a9b59f" stroke-width="4" stroke-linecap="round"/>
+  <text x="65" y="90" fill="#35473e" font-family="Georgia,serif" font-size="25" letter-spacing="7">TARANG</text>
+  <text x="68" y="125" fill="#647568" font-family="Arial,sans-serif" font-size="11" letter-spacing="4">REAL-TIME CONNECTION</text>
+  <text x="68" y="470" fill="#35473e" font-family="Georgia,serif" font-size="20">Conversations, in sync.</text>
+</svg>

@@ -1,40 +1,52 @@
-import React from 'react';
-import Navbar from './components/Navbar';
-import Hero from './sections/Hero';
-import About from './sections/About';
-import Skills from './sections/Skills';
-import Education from './sections/Education';
-import Experience from './sections/Experience';
-import Projects from './sections/Projects';
-import Achievements from './sections/Achievements';
-import Certifications from './sections/Certifications';
-import Languages from './sections/Languages';
-import Contact from './sections/Contact';
-import Footer from './sections/Footer';
+﻿import Sidebar from "./components/navigation/Sidebar";
+import MobileNav from "./components/navigation/MobileNav";
+import ScrollControls from "./components/common/ScrollControls";
+import Hero from "./sections/home/Hero";
+import About from "./sections/about/About";
+import Skills from "./sections/skills/Skills";
+import Projects from "./sections/projects/Projects";
+import CompetitiveProgramming from "./sections/competitive-programming/CompetitiveProgramming";
+import Achievements from "./sections/achievements/Achievements";
+import Education from "./sections/education/Education";
+import Certifications from "./sections/certifications/Certifications";
+import Resume from "./sections/resume/Resume";
+import SocialLinks from "./sections/social-links/SocialLinks";
+import Contact from "./sections/contact/Contact";
+import useActiveSection from "./hooks/useActiveSection";
+import { portfolio } from "./data/portfolio";
 
 function App() {
-  return (
-    <div className="relative min-h-screen bg-white text-textCharcoal antialiased">
-      {/* Sticky header navbar */}
-      <Navbar />
+  const activeSection = useActiveSection();
 
-      {/* Main sections */}
-      <main className="relative z-10">
-        <Hero />
-        <About />
-        <Skills />
-        <Education />
-        <Experience />
-        <Projects />
-        <Achievements />
-        <Certifications />
-        <Languages />
-        <Contact />
+  return (
+    <>
+      <Sidebar activeSection={activeSection} />
+      <MobileNav activeSection={activeSection} />
+
+      <main className="main-content">
+        <div className="content-container">
+          <Hero />
+          <About />
+          <Skills />
+          <Projects />
+          <CompetitiveProgramming />
+          <Achievements />
+          <Education />
+          <Certifications />
+          <Resume />
+          <SocialLinks />
+          <Contact />
+
+          <footer className="site-footer">
+            <a href="#home" className="footer-brand">DK<span>.</span></a>
+            <p>{portfolio.copyright}</p>
+            <a href="#home" className="footer-back">Back to top ↑</a>
+          </footer>
+        </div>
       </main>
 
-      {/* Page Footer */}
-      <Footer />
-    </div>
+      <ScrollControls />
+    </>
   );
 }
 

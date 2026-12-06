@@ -1,0 +1,24 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#e9e3dc"/><stop offset="1" stop-color="#d6cfc5"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="520" fill="url(#bg)"/>
+  <circle cx="730" cy="90" r="190" fill="#fff" opacity=".2"/>
+  <rect x="145" y="85" width="610" height="350" rx="13" fill="#faf8f3" stroke="#b9afa2" stroke-width="2"/>
+  <path d="M145 98 Q145 85 158 85 H742 Q755 85 755 98 V125 H145 Z" fill="#39332d"/>
+  <circle cx="170" cy="105" r="5" fill="#d2b68e"/>
+  <circle cx="190" cy="105" r="5" fill="#b8a995"/>
+  <circle cx="210" cy="105" r="5" fill="#8b8175"/>
+  <rect x="185" y="165" width="215" height="9" rx="4" fill="#b69b72"/>
+  <rect x="185" y="193" width="300" height="25" rx="3" fill="#39332d"/>
+  <rect x="185" y="232" width="230" height="7" rx="3" fill="#b9afa2"/>
+  <rect x="185" y="250" width="190" height="7" rx="3" fill="#c9c1b7"/>
+  <rect x="185" y="285" width="100" height="28" rx="3" fill="#39332d"/>
+  <rect x="540" y="155" width="150" height="190" rx="5" fill="#e4d9c8"/>
+  <circle cx="615" cy="225" r="48" fill="#b69b72" opacity=".65"/>
+  <path d="M575 280 Q615 240 655 280" fill="#8b8175"/>
+  <text x="65" y="470" fill="#51463b" font-family="Georgia,serif" font-size="20">A personal space on the web.</text>
+  <text x="65" y="55" fill="#51463b" font-family="Arial,sans-serif" font-size="12" letter-spacing="4">SELECTED DIGITAL WORK</text>
+</svg>

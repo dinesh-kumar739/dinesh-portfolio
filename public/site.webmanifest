@@ -1,0 +1,17 @@
+﻿{
+  "name": "Dinesh Kushwaha | MERN Stack Developer",
+  "short_name": "Dinesh Portfolio",
+  "description": "Portfolio of Dinesh Kushwaha, Software Developer and MERN Stack Developer.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f4ed",
+  "theme_color": "#f7f4ed",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

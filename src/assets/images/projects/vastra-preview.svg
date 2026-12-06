@@ -1,0 +1,20 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#eee6d8"/><stop offset="1" stop-color="#d7c8b4"/>
+    </linearGradient>
+    <linearGradient id="cloth" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#8a7864"/><stop offset="1" stop-color="#4e4439"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="520" fill="url(#bg)"/>
+  <circle cx="720" cy="100" r="180" fill="#fff" opacity=".15"/>
+  <path d="M450 110 Q450 65 490 65 Q520 65 520 92 Q520 110 495 115" fill="none" stroke="#665747" stroke-width="8" stroke-linecap="round"/>
+  <path d="M495 115 L250 205 L700 205 Z" fill="none" stroke="#665747" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M350 205 L290 265 L330 460 Q480 490 630 460 L670 265 L610 205 L555 240 L495 205 L435 240 Z" fill="url(#cloth)"/>
+  <path d="M435 240 Q495 290 555 240" fill="none" stroke="#d9c8ae" stroke-width="5"/>
+  <path d="M450 260 L450 445 M540 260 L540 445" stroke="#fff" opacity=".15" stroke-width="3"/>
+  <text x="65" y="90" fill="#574a3c" font-family="Georgia,serif" font-size="25" letter-spacing="7">VASTRA</text>
+  <text x="68" y="125" fill="#766957" font-family="Arial,sans-serif" font-size="11" letter-spacing="4">A MODERN FASHION STORE</text>
+  <text x="68" y="470" fill="#665747" font-family="Georgia,serif" font-size="20">Style, thoughtfully curated.</text>
+</svg>

@@ -1,0 +1,17 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f4ed"/>
+      <stop offset="1" stop-color="#e8dfce"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#background)"/>
+  <rect x="54" y="54" width="1092" height="522" rx="5" fill="none" stroke="#b69b72" stroke-opacity=".45"/>
+  <text x="100" y="145" font-family="Arial,sans-serif" font-size="17" letter-spacing="7" fill="#8b8175">SOFTWARE DEVELOPER · PORTFOLIO</text>
+  <text x="96" y="305" font-family="Georgia,serif" font-size="88" fill="#29251f">Dinesh Kushwaha</text>
+  <rect x="102" y="350" width="85" height="3" fill="#b69b72"/>
+  <text x="100" y="405" font-family="Arial,sans-serif" font-size="27" fill="#655b50">MERN Stack Developer</text>
+  <text x="100" y="455" font-family="Arial,sans-serif" font-size="18" fill="#8b8175">Building thoughtful digital experiences.</text>
+  <text x="100" y="530" font-family="Arial,sans-serif" font-size="15" letter-spacing="3" fill="#8b8175">REACT · NODE.JS · EXPRESS · MONGODB</text>
+  <text x="1080" y="530" text-anchor="end" font-family="Georgia,serif" font-size="42" fill="#b69b72">DK.</text>
+</svg>
